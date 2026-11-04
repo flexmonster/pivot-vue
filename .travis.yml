@@ -22,6 +22,7 @@ before_script:
 - chmod +x ./framework-integration-testing/launchScripts/vue/vue2TestLaunch.sh
 - chmod +x ./framework-integration-testing/launchScripts/vue/vue3TestLaunch.sh
 - chmod +x ./framework-integration-testing/launchScripts/vue/vueKillPorts.sh
+- curl -sv -m 20 -X OPTIONS -H "Origin: http://localhost:5173" -H "Access-Control-Request-Method: POST" https://olap.flexmonster.com:9500/save
 script:
 - bash ./framework-integration-testing/launchScripts/vue/vue2ES6.sh
 - bash ./framework-integration-testing/launchScripts/vue/vue2TestLaunch.sh
